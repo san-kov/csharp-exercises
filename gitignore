@@ -1,0 +1,98 @@
+
+# --- OS cruft ---
+.DS_Store
+Thumbs.db
+
+# --- Build & publish outputs ---
+bin/
+obj/
+[Bb]uild/
+[Bb]uilds/
+out/
+publish/
+
+# --- Package artifacts ---
+*.nupkg
+*.snupkg
+*.nuspec
+
+# --- Binaries & symbols ---
+*.dll
+*.exe
+*.pdb
+
+# --- Logs, caches, temp ---
+*.log
+*.tmp
+*.cache
+*.svclog
+*.opendb
+*.ide
+*.jfm
+
+# --- Visual Studio / Rider / VS Code ---
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+.vscode/
+
+# --- Test results & coverage ---
+TestResult*/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+.coverage/
+coverage/
+.coverageinfo
+BenchmarkDotNet.Artifacts/
+
+# --- EF Core & local data ---
+# Keep Migrations (they should be committed). Ignore local dev databases.
+*.db
+*.db-shm
+*.db-wal
+*.mdf
+*.ldf
+
+# --- Secrets & environment ---
+# Use dotnet user-secrets or env vars; keep sample env files.
+.env
+.env.*
+!.env.example
+secrets.json
+appsettings.*.Local.json
+
+# --- Frontend (if present in solution) ---
+node_modules/
+dist/
+build/
+
+# --- NuGet, Paket, tools ---
+packages/
+.nuget/
+ paket-files/
+.tools/
+
+# --- Resharper ---
+_ReSharper.Caches/
+*_ReSharper.Caches/
+
+# --- Azure, Docker, Containers ---
+# Docker build artifacts (images are external)
+**/*.orleans.g.cs
+docker-compose.override.yml
+# If you keep env-specific compose overrides locally per dev:
+docker-compose.*.local.yml
+
+# --- Misc ---
+*.bak
+*.orig
+*.rej
+*.swp
+*.swo
+*.sln.iml
